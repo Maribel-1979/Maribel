@@ -1,0 +1,67 @@
+# 👾 Diego — Level Up
+**🎮 Gamer | 🤖 Aprendiendo IA | 🎬 Creador de contenido en formación | 🧠 Futuro desarrollador**
+
+---
+
+## 🕹 Sobre mí
+
+¡Hola! Soy Diego y tengo 11 años. Me encanta aprender cosas nuevas sobre inteligencia artificial, programación y tecnología. Cuando no estoy estudiando, seguramente estoy jugando Valorant, Minecraft, Roblox, LoL o Fortnite.
+
+Actualmente estoy haciendo un Taller de Especialización en IA y este perfil será mi espacio para compartir todo lo que vaya creando. Mi objetivo es desarrollar bots para Discord, herramientas para streamers y proyectos que mezclen videojuegos con programación. ⚡
+
+---
+
+## 🎯 Qué estoy aprendiendo
+
+- 🤖 Inteligencia Artificial
+- 💻 Programación
+- 📦 Git y GitHub
+- 📡 Bots para Discord
+- 🎮 Desarrollo de herramientas para gamers
+- 🎬 Creación de contenido para Twitch / YouTube / TikTok
+- 🧠 Automatización con scripts
+- ⚡ Trabajo en equipo y resolución de problemas
+
+---
+
+## ⚡ Proyectos
+
+### 🤖 Bot para Discord
+Un bot con comandos útiles para mi servidor, incluyendo bienvenida, moderación y comandos divertidos.
+**Herramientas:** Python, Discord API, GitHub.
+
+### 🎮 Calculadora para gamers
+Una pequeña aplicación para calcular estadísticas o ELO de distintos juegos.
+**Herramientas:** HTML, CSS, JavaScript.
+
+### 🎬 Página web de creador
+Mi primera web para mostrar mis redes, proyectos y contenido.
+**Herramientas:** HTML, CSS, GitHub Pages.
+
+### 📊 Scripts para estadísticas
+Pequeños programas para organizar datos de partidas y practicar programación.
+**Herramientas:** Python.
+
+---
+
+## 📦 El setup
+
+| Herramienta | Uso | Nivel |
+|-------------|-----|:----:|
+| GitHub | Guardar proyectos | ⭐⭐⭐☆ |
+| VS Code | Programar | ⭐⭐⭐☆ |
+| Python | Bots y automatización | ⭐⭐☆☆ |
+| IA | Aprender y crear ideas | ⭐⭐⭐⭐ |
+
+---
+
+## 📡 Encontrame
+
+- 👾 GitHub: https://github.com/[tu-usuario]
+- 💬 Discord: **[tu-usuario]**
+- 🎬 Twitch: https://twitch.tv/[tu-canal]
+- 📺 YouTube: https://youtube.com/@[tu-canal]
+
+---
+
+> 🎯 *"Cada proyecto es un nuevo nivel. Lo importante no es jugar perfecto, sino seguir aprendiendo y nunca dejar de crear."* 🚀
